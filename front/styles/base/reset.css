@@ -1,1 +1,19 @@
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+}
 
+.main_container {
+    background-color: #F5F7FA;
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.main_content {
+    width: 85%;
+    height: auto;
+    margin-top: 30px;
+    flex-direction: column;
+}
