@@ -1,0 +1,28 @@
+@media (max-width: 850px) {
+    #review_container {
+        display: none;
+    }
+
+    .review_items_container_titles,
+    .review_items_container {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr 1fr 1.1fr 75px;
+        align-items: center;
+        gap: 10px;
+        padding: 15px;
+        border: solid 0.1px transparent;
+        box-sizing: border-box;
+    }
+
+    .review_items_container {
+        border-color: #E2E7EF;
+    }
+
+    .review_items_container_titles_text,
+    .item_container,
+    .rating_container,
+    .moderation_container {
+        justify-self: start;
+        text-align: left;
+    }
+}

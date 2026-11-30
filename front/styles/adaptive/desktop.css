@@ -1,1 +1,39 @@
+@media (max-width: 1200px) {
+    .header,
+    .main_content {
+        width: 92%;
+    }
 
+    .review_items_container_titles,
+    .review_items_container {
+        grid-template-columns: 80px 130px 1fr 105px 105px 70px;
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .category {
+        font-size: 13px;
+        padding: 5px 10px;
+    }
+
+    .rating_container {
+        gap: 3px;
+    }
+
+    .rating_star {
+        font-size: 16px;
+    }
+
+    .status {
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+
+    .arrow {
+        margin-left: 12px;
+    }
+
+    .moderation_container {
+        gap: 12px;
+    }
+}
