@@ -25,4 +25,9 @@
         justify-self: start;
         text-align: left;
     }
+
+    .create_review_content {
+        width: 85%;
+    }
+
 }

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>StudentVoice — Оставить отзыв</title>
+        <link rel="stylesheet" href="../styles/styles.css">
+        <link rel="stylesheet" href="../styles/components/pages.css">
+        <link rel="stylesheet" href="../styles/adaptive/tablet.css">
+        <link rel="stylesheet" href="../styles/adaptive/mobile.css">
+        <link rel="preconnect" href="https://googleapis.com">
+        <link rel="preconnect" href="https://gstatic.com" crossorigin>
+        <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    </head>
+
+    <body>
+        <header class="header_container">
+            <div class="header">
+                <a href="index.html" class="header_title_link">
+                    <h1 class="header_title">StudentVoice</h1>
+                </a>
+                <p class="header_anon_text">на 100% анонимно</p>
+            </div>
+        </header>
+
+        <main class="main_container">
+            <div class="main_content create_review_content">
+                <a href="index.html" class="back_to_main_link">← Назад ко всем отзывам</a>
+
+                <div class="create_review_card">
+                    <div class="create_review_header">
+                        <p class="main_title">Оставить отзыв</p>
+                        <p class="sub_main_title">Слушайте студентов. Делайте колледж лучше.</p>
+                    </div>
+
+                    <form class="create_review_form">
+                        <div class="form_field_container">
+                            <label class="form_field_label" for="review_category_select">Категория</label>
+                            <select id="review_category_select" class="form_field_select">
+                                <option value="" disabled selected>Выберите категорию</option>
+                                <option value="Инфраструктура">Инфраструктура</option>
+                                <option value="Учебный процесс">Учебный процесс</option>
+                                <option value="Питание">Курс</option>
+                            </select>
+                        </div>
+
+                        <div class="form_field_container">
+                            <label class="form_field_label">Оценка</label>
+                            <div class="form_rating_container">
+                                <span class="form_rating_star">☆</span>
+                                <span class="form_rating_star">☆</span>
+                                <span class="form_rating_star">☆</span>
+                                <span class="form_rating_star">☆</span>
+                                <span class="form_rating_star">☆</span>
+                            </div>
+                        </div>
+
+                        <div class="form_field_container">
+                            <label class="form_field_label" for="review_text_area">Ваш отзыв</label>
+                            <textarea id="review_text_area" class="form_field_textarea" placeholder="Напишите ваш отзыв или предложение..."></textarea>
+                        </div>
+
+                        <button type="submit" class="create_review_submit">Отправить отзыв</button>
+                    </form>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

@@ -3,6 +3,7 @@
 @import url("./components/stats.css");
 @import url("./components/reviews.css");
 @import url("./components/pagination.css");
+@import url("./components/pages.css");
 
 @import url("./adaptive/desktop.css");
 @import url("./adaptive/tablet.css");

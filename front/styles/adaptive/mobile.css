@@ -86,6 +86,7 @@
         align-items: center;
         justify-content: center;
         margin-left: auto;
+        padding: 0;
         width: 48%;
         height: 40px;
         background-color: #0035BC;
@@ -93,11 +94,13 @@
         font-family: 'Inter', sans-serif;
         font-size: 14px;
         font-weight: 500;
+        text-decoration: none;
         border: none;
         border-radius: 8px;
         cursor: pointer;
         transition: 0.4s;
     }
+
 
     .review_button:hover {
         transform: scale(1.03);
@@ -157,4 +160,26 @@
         padding: 0;
         margin: 0;
     }
+
+    .header_anon_text {
+        font-size: 13px;
+    }
+
+    .auth_card {
+        width: 90%;
+        padding: 25px 20px;
+    }
+
+    .create_review_content {
+        width: 92%;
+    }
+
+    .create_review_card {
+        padding: 20px;
+    }
+
+    .create_review_submit {
+        width: 100%;
+    }
+
 }
