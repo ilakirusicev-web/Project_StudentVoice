@@ -33,31 +33,34 @@
                         <p class="sub_main_title">Слушайте студентов. Делайте колледж лучше.</p>
                     </div>
 
-                    <form class="create_review_form">
+                    <form class="create_review_form" id="reviewForm" novalidate>
                         <div class="form_field_container">
                             <label class="form_field_label" for="review_category_select">Категория</label>
                             <select id="review_category_select" class="form_field_select">
                                 <option value="" disabled selected>Выберите категорию</option>
                                 <option value="Инфраструктура">Инфраструктура</option>
                                 <option value="Учебный процесс">Учебный процесс</option>
-                                <option value="Питание">Курс</option>
+                                <option value="Курс">Курс</option>
                             </select>
+                            <span class="form_error_message" id="categoryError"></span>
                         </div>
 
                         <div class="form_field_container">
                             <label class="form_field_label">Оценка</label>
-                            <div class="form_rating_container">
-                                <span class="form_rating_star">☆</span>
-                                <span class="form_rating_star">☆</span>
-                                <span class="form_rating_star">☆</span>
-                                <span class="form_rating_star">☆</span>
-                                <span class="form_rating_star">☆</span>
+                            <div class="form_rating_container" id="ratingContainer">
+                                <span class="form_rating_star" data-value="1">☆</span>
+                                <span class="form_rating_star" data-value="2">☆</span>
+                                <span class="form_rating_star" data-value="3">☆</span>
+                                <span class="form_rating_star" data-value="4">☆</span>
+                                <span class="form_rating_star" data-value="5">☆</span>
                             </div>
+                            <span class="form_error_message" id="ratingError"></span>
                         </div>
 
                         <div class="form_field_container">
                             <label class="form_field_label" for="review_text_area">Ваш отзыв</label>
                             <textarea id="review_text_area" class="form_field_textarea" placeholder="Напишите ваш отзыв или предложение..."></textarea>
+                            <span class="form_error_message" id="textError"></span>
                         </div>
 
                         <button type="submit" class="create_review_submit">Отправить отзыв</button>
@@ -65,5 +68,7 @@
                 </div>
             </div>
         </main>
+
+        <script src="../script/create-review.js"></script>
     </body>
 </html>
