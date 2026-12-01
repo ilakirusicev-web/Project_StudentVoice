@@ -116,13 +116,13 @@
 .create_review_form {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 16px;
 }
 
 .form_field_container {
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    gap: 6px;
 }
 
 .form_field_label {
@@ -141,6 +141,7 @@
     font-family: 'Inter', sans-serif;
     font-size: 14px;
     color: #1E293B;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .form_field_textarea {
@@ -155,6 +156,19 @@
     font-size: 14px;
     color: #1E293B;
     resize: none;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form_field_select.error,
+.form_field_textarea.error {
+    border-color: #DC2626;
+    background-color: #FEF2F2;
+}
+
+.form_error_message {
+    font-size: 12px;
+    color: #DC2626;
+    min-height: 16px;
 }
 
 .form_rating_container {
@@ -167,6 +181,16 @@
     font-size: 25px;
     color: #778398;
     cursor: pointer;
+    user-select: none;
+    transition: color 0.2s ease, transform 0.1s ease;
+}
+
+.form_rating_star:hover {
+    transform: scale(1.1);
+}
+
+.form_rating_star.active {
+    color: #F59E0B;
 }
 
 .create_review_submit {
