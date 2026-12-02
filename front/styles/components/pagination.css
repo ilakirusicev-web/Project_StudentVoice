@@ -1,0 +1,100 @@
+.page_nav_container {
+    width: 100%;
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.page_text {
+    margin: 0;
+    padding: 0;
+    color: #778398;
+    font-size: 15px;
+}
+
+.page_navigation_container {
+    width: 255px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+
+.move_page_forward {
+    padding-left: 15px;
+    display: block;
+    opacity: 0.5;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.move_page_forward:hover {
+    opacity: 1;
+    transform: scale(1.25);
+}
+
+.move_page_back {
+    padding-right: 15px;
+    opacity: 0.5;
+    display: block;
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.move_page_back:hover {
+    opacity: 1;
+    transform: scale(1.25);
+}
+
+.pagination_container {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+}
+
+.pagination {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    list-style: none; 
+}
+
+.pagination_page {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 7px;
+    color: #ffffff;
+    background-color: #0035BC;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.pagination_page:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.page_number {
+    margin-left: 10px;
+    background-color: transparent;
+    resize: none;
+    width: 43px;
+    height: 35px;
+    border: solid 1px #ffffff;
+    border-radius: 7px;
+    text-align: center;
+    align-content: center;
+}
